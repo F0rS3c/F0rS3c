@@ -14,7 +14,6 @@ Software engineer with experience across full-stack web development, mobile appl
 
 I work primarily with React, Node.js, Laravel, Python, Flutter, and Rust. I focus on maintainable architecture, clear user workflows, reliable error handling, and software that behaves honestly under real-world conditions.
 
-**Currently seeking:** Junior Software Engineer / Full-Stack Developer opportunities in Germany and Europe, with visa sponsorship and relocation support.
 
 ---
 
@@ -31,34 +30,6 @@ I work primarily with React, Node.js, Laravel, Python, Flutter, and Rust. I focu
 
 ---
 
-## Selected Experience
-
-### Developer and Architect — Pharmacy Point-of-Sale System  
-**Rochdi Pharmacy · Sep 2024 – May 2025**
-
-Designed and built a pharmacy POS system using Laravel, React, and Python. The system supported production use for nine months, reduced checkout time by 40%, and included an OCR/ML prescription-processing prototype.
-
-### Cloud Security and Penetration-Testing Platform Developer  
-**RABYAS Services · Feb – May 2024**
-
-Developed a cloud security and pentesting platform using AWS and Docker, with reporting workflows designed to reduce manual analysis time.
-
-### Repair Management System Developer  
-**RABYAS Services · Jun – Sep 2023**
-
-Built a real-time repair-management system for tracking jobs, status updates, and operational workflows.
-
-### Full-Stack and Web Application Developer  
-**Taibi Khalfi & Cts · Nov 2022 – May 2023**
-
-Delivered an AI interior-design web application and a real-estate marketplace, covering frontend interfaces, backend logic, and data workflows.
-
-### Web and Security Developer — Bug Bounty Platform  
-**Blendedcoders · Feb – Jun 2022**
-
-Worked on a bug bounty platform combining web development with security-focused features and reporting.
-
----
 
 ## Selected Open-Source Projects
 
@@ -102,15 +73,6 @@ Browser-based memory-forensics tool that parses Windows memory dumps locally usi
 | Security | Web application security, recon tooling, proxy workflows, vulnerability reporting |
 | Networking | Cisco CCNA, TCP/IP, DNS, HTTP/TLS, network diagnostics |
 
----
-
-## Education
-
-**State Engineering Diploma in Software Engineering**  
-ESTEM — Casablanca, Morocco · Graduated June 2024
-
-**Bachelor's Degree in Software Engineering**  
-ESTEM — Casablanca, Morocco · 2022
 
 ---
 
@@ -122,13 +84,6 @@ ESTEM — Casablanca, Morocco · 2022
 
 ---
 
-## Languages
-
-- Arabic — Native
-- French — Fluent
-- English — B2
-
----
 
 ## GitHub Activity
 
