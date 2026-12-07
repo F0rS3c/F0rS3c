@@ -1,37 +1,22 @@
 # F0rS3c
 
-**Software Engineer | Full-Stack Developer**
+**Software Engineer | Full-Stack Developer | Security Tools Builder**
 
-Casablanca, Morocco · State Engineering Diploma in Software Engineering (ESTEM, 2024)
-
-[Portfolio](https://f0rs3c.github.io/) · [LinkedIn](https://www.linkedin.com/in/Imsayif/) · [Email](mailto:Elkheirilyas@outlook.com)
+I build practical software from scratch — web applications, Windows utilities, and authorized security-testing tools.
 
 ---
 
-## Professional Summary
+## About
 
-Software engineer with experience across full-stack web development, mobile applications, cloud-backed systems, and security tooling. My background includes production business software, internship and freelance development work, and independent open-source projects built and tested end to end.
+Software engineer focused on full-stack development, native Windows utilities, and security tooling. I build complete tools with real workflows, careful error handling, and honest status reporting.
 
-I work primarily with React, Node.js, Laravel, Python, Flutter, and Rust. I focus on maintainable architecture, clear user workflows, reliable error handling, and software that behaves honestly under real-world conditions.
-
-
----
-
-## Core Competencies
-
-- Full-stack web application development
-- REST API design and backend services
-- Business systems: point of sale, repair management, marketplaces, admin workflows
-- Security tooling for authorized testing: recon, scanning, proxy workflows, reporting
-- Native Windows utilities with Rust, Tauri, and egui
-- Database design with MongoDB, MySQL, and SQL/NoSQL systems
-- Docker-based development and deployment workflows
-- Technical documentation, testing, and iterative product improvement
+- **Focus:** full-stack apps, bug bounty tooling, Windows utilities, developer tools
+- **Working style:** build, test on real targets, verify results, document clearly
+- **Testing rule:** security tools are built for systems I own or have explicit permission to test
 
 ---
 
-
-## Selected Open-Source Projects
+## Selected Projects
 
 ### [BountyBox](https://github.com/F0rS3c/BountyBox)
 Self-hosted bug bounty toolbox containing 30 recon and vulnerability tools reimplemented from scratch in Node.js. Includes scanner templates, CVSS tooling, run history, exports, and a complete English/French/Arabic interface with RTL support.
@@ -71,34 +56,24 @@ Browser-based memory-forensics tool that parses Windows memory dumps locally usi
 | Databases | MongoDB, MySQL, SQL/NoSQL |
 | Tools & Platforms | Git, GitHub, Docker, AWS, Tauri, Windows |
 | Security | Web application security, recon tooling, proxy workflows, vulnerability reporting |
-| Networking | Cisco CCNA, TCP/IP, DNS, HTTP/TLS, network diagnostics |
-
-
----
-
-## Certifications
-
-- Cisco Certified Network Associate (CCNA) ×2
-- Scrum Foundation Professional Certificate (SFPC)
-- Microsoft certification
+| Networking | TCP/IP, DNS, HTTP/TLS, network diagnostics |
 
 ---
-
 
 ## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=F0rS3c&theme=github&hide_border=true&area=true&custom_title=Contribution%20Activity&height=280&radius=8" alt="Ilyas El Kheir contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=F0rS3c&theme=github&hide_border=true&area=true&custom_title=Contribution%20Activity&height=280&radius=8" alt="F0rS3c contribution activity graph" width="100%" />
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=F0rS3c&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Ilyas El Kheir GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=F0rS3c&layout=compact&hide_border=true&theme=github_dark" alt="Ilyas El Kheir top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=F0rS3c&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="F0rS3c GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=F0rS3c&layout=compact&hide_border=true&theme=github_dark" alt="F0rS3c top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=F0rS3c&theme=dark&hide_border=true&card_width=760" alt="Ilyas El Kheir contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=F0rS3c&theme=dark&hide_border=true&card_width=760" alt="F0rS3c contribution streak" />
 
 <br />
 
@@ -112,7 +87,4 @@ Browser-based memory-forensics tool that parses Windows memory dumps locally usi
 
 ## Contact
 
-- **Portfolio:** https://f0rs3c.github.io/
-- **LinkedIn:** https://www.linkedin.com/in/Imsayif/
-- **Email:** Elkheirilyas@outlook.com
-- **GitHub:** https://github.com/F0rS3c
+GitHub issues and pull requests are the best way to reach me about these projects.
