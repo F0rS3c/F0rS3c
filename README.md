@@ -64,12 +64,12 @@ Browser-based memory-forensics tool that parses Windows memory dumps locally usi
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=F0rS3c&theme=github&hide_border=true&area=true&custom_title=Contribution%20Activity&height=280&radius=8" alt="F0rS3c contribution activity graph" width="100%" />
+<img src="assets/activity.svg" alt="F0rS3c contribution activity graph" width="100%" />
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=F0rS3c&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="F0rS3c GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=F0rS3c&layout=compact&hide_border=true&theme=github_dark" alt="F0rS3c top languages" />
+<img height="165" src="assets/stats.svg" alt="F0rS3c GitHub stats" />
+<img height="165" src="assets/top-langs.svg" alt="F0rS3c top languages" />
 
 <br />
 
@@ -77,9 +77,10 @@ Browser-based memory-forensics tool that parses Windows memory dumps locally usi
 
 <br />
 
-<a href="https://github.com/F0rS3c/BountyBox"><img src="https://github-readme-stats.vercel.app/api/pin/?username=F0rS3c&repo=BountyBox&hide_border=true&theme=github_dark" alt="BountyBox repository card" /></a>
-<a href="https://github.com/F0rS3c/ProxyBox-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=F0rS3c&repo=ProxyBox-&hide_border=true&theme=github_dark" alt="ProxyBox repository card" /></a>
-<a href="https://github.com/F0rS3c/NetPulse"><img src="https://github-readme-stats.vercel.app/api/pin/?username=F0rS3c&repo=NetPulse&hide_border=true&theme=github_dark" alt="NetPulse repository card" /></a>
+<a href="https://github.com/F0rS3c/Savepoint"><img src="assets/pin-savepoint.svg" alt="Savepoint repository card" /></a>
+<a href="https://github.com/F0rS3c/BountyBox"><img src="assets/pin-bountybox.svg" alt="BountyBox repository card" /></a>
+<a href="https://github.com/F0rS3c/ProxyBox-"><img src="assets/pin-proxybox.svg" alt="ProxyBox repository card" /></a>
+<a href="https://github.com/F0rS3c/NetPulse"><img src="assets/pin-netpulse.svg" alt="NetPulse repository card" /></a>
 
 </div>
 
